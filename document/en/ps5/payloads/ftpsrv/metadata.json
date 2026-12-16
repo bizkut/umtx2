@@ -11,6 +11,28 @@
   "toPort": 9021,
   "versions": [
     {
+      "version": "0.23",
+      "fileName": "ftpsrv-ps5.elf",
+      "filePath": "payloads/ftpsrv/0.23/ftpsrv-ps5.elf",
+      "downloadUrl": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+      "hash": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
+      "fileSize": 192728,
+      "releaseDate": "2026-12-16",
+      "isDefault": true,
+      "isPreRelease": false,
+      "changelog": [
+        "PS5: add support for SELF decryption on firmware 14.23",
+        "Fix file transfers and directory listings in active mode (PORT)",
+        "Fix hang when switching from active to passive mode in the same session",
+        "Only accept PORT addresses that belong to the connected client (prevents FTP bounce attacks)",
+        "Allow append command to create files that do not exist",
+        "Fix corrupted uploads following a failed download that was resumed with REST",
+        "Fix downloads that failed when a write was interrupted",
+        "Truncate partially overwritten files when an upload fails, so they can be resumed correctly",
+        "Report the actual error when an upload fails, e.g., when the disk is full"
+      ]
+    },
+    {
       "version": "0.22",
       "fileName": "ftpsrv-ps5.elf",
       "filePath": "payloads/ftpsrv/0.22/ftpsrv-ps5.elf",
@@ -18,7 +40,7 @@
       "hash": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
       "fileSize": 192432,
       "releaseDate": "2026-11-08",
-      "isDefault": true,
+      "isDefault": false,
       "isPreRelease": false,
       "changelog": [
         "\u26a0 This is a pre-release version. Use with caution."
